@@ -1,0 +1,6 @@
+# IBM Plex Sans/Mono latin woff2 — @fontsource/ibm-plex-{sans,mono}@5.2.5 via cdn.jsdelivr.net (받은 날 2026-11-29), SIL OFL 1.1 (OFL.txt = github.com/IBM/plex LICENSE.txt)
+3c5a451f9ec27a354b0c2bcca636c6ec17a651281aabf29f8427e210a1d31e85  factory/work/xlayer_tapeout_accelerate_2026/make/app/fonts/ibm-plex-mono-latin-400-normal.woff2
+c4d3deb734a27e6d0dc7a6b464779f70ba1c272e26287860a14e35e85acb5b76  factory/work/xlayer_tapeout_accelerate_2026/make/app/fonts/ibm-plex-mono-latin-600-normal.woff2
+3b646991d30055a93a4ecc499713d4347953a74a947ecab435ab72070cbdab0e  factory/work/xlayer_tapeout_accelerate_2026/make/app/fonts/ibm-plex-sans-latin-400-normal.woff2
+8960851d691c054ed38e259bdcf1a6190d157b4203ed5bb32c632a863fb8ec2f  factory/work/xlayer_tapeout_accelerate_2026/make/app/fonts/ibm-plex-sans-latin-600-normal.woff2
+42e7b0c143c19df9d99fd896e76b48f846edf0902d200bc29796b34d12c33aa7  factory/work/xlayer_tapeout_accelerate_2026/make/app/fonts/ibm-plex-sans-latin-700-normal.woff2
